@@ -1,8 +1,10 @@
 import { db } from '../config/firebase';
+import { getDoc } from 'firebase/firestore';
 import { 
   collection, 
   addDoc, 
-  getDocs, 
+  getDocs,
+  getDoc, 
   updateDoc,
   deleteDoc, 
   doc,
