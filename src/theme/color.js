@@ -1,0 +1,33 @@
+export const lightTheme = {
+  background: '#FFFFFF',
+  backgroundSecondary: '#F5F5F5',
+  text: '#000000',
+  textSecondary: '#666666',
+  primary: '#4A90E2',
+  primaryDark: '#357ABD',
+  border: '#E0E0E0',
+  card: '#FFFFFF',
+  cardShadow: 'rgba(0, 0, 0, 0.1)',
+  error: '#E74C3C',
+  success: '#2ECC71',
+  warning: '#F39C12',
+  chartBackground: '#FAFAFA',
+  setBackground: '#F0F0F0',
+};
+
+export const darkTheme = {
+  background: '#121212',
+  backgroundSecondary: '#1E1E1E',
+  text: '#FFFFFF',
+  textSecondary: '#B0B0B0',
+  primary: '#4A90E2',
+  primaryDark: '#357ABD',
+  border: '#333333',
+  card: '#1E1E1E',
+  cardShadow: 'rgba(255, 255, 255, 0.1)',
+  error: '#E74C3C',
+  success: '#2ECC71',
+  warning: '#F39C12',
+  chartBackground: '#2A2A2A',
+  setBackground: '#252525',
+};
